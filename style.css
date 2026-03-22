@@ -1,0 +1,63 @@
+body {
+  font-family: Arial;
+  background: #eef2f7;
+  margin: 0;
+  text-align: center;
+}
+
+.container {
+  padding: 20px;
+}
+
+.input-box input {
+  padding: 10px;
+  margin: 5px;
+}
+
+button {
+  padding: 10px 15px;
+  background: #4caf50;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.progress-bar {
+  width: 80%;
+  height: 20px;
+  background: #ccc;
+  margin: 10px auto;
+  border-radius: 10px;
+}
+
+#progress {
+  height: 100%;
+  width: 0%;
+  background: #4caf50;
+  border-radius: 10px;
+}
+
+.task-list {
+  margin-top: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  margin: 10px auto;
+  width: 80%;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.done {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .card {
+    width: 95%;
+  }
+}
